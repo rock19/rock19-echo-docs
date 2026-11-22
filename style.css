@@ -1,0 +1,260 @@
+:root {
+  --night: #0E1730;
+  --night-soft: #17233F;
+  --night-plum: #241F38;
+  --paper: #FBF6E9;
+  --paper-deep: #F3E9D6;
+  --card: #FFFDF8;
+  --ink: #232838;
+  --ink-soft: #5C6274;
+  --ink-faint: #8A8F9E;
+  --gold: #C9A24B;
+  --gold-soft: #E3C98E;
+  --line: rgba(201, 162, 75, 0.32);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1100px 520px at 50% -160px, rgba(201, 162, 75, 0.16), transparent 70%),
+    linear-gradient(180deg, var(--paper), var(--paper-deep));
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans TC",
+    "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--ink);
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #8B6A21;
+}
+
+.site-header {
+  position: relative;
+  overflow: hidden;
+  padding: 56px 24px 46px;
+  text-align: center;
+  color: #F8F2E4;
+  background:
+    radial-gradient(620px 260px at 50% 0%, rgba(201, 162, 75, 0.22), transparent 70%),
+    linear-gradient(155deg, var(--night), var(--night-soft) 55%, var(--night-plum));
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(201, 162, 75, 0.22);
+  border-radius: 18px;
+  pointer-events: none;
+}
+
+.brand {
+  margin: 0;
+  font-family: "Songti TC", "Noto Serif TC", "STSong", serif;
+  font-size: clamp(30px, 6vw, 42px);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+  color: var(--gold-soft);
+}
+
+.tagline {
+  margin: 10px 0 0;
+  font-size: 13.5px;
+  letter-spacing: 0.08em;
+  color: rgba(248, 242, 228, 0.72);
+}
+
+.container {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px 72px;
+}
+
+.card {
+  margin-top: 34px;
+  padding: 34px 32px 38px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow:
+    0 22px 60px rgba(32, 28, 18, 0.09),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+}
+
+h2 {
+  margin: 38px 0 12px;
+  font-family: "Songti TC", "Noto Serif TC", "STSong", serif;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--night);
+}
+
+h2:first-child {
+  margin-top: 0;
+}
+
+h3 {
+  margin: 26px 0 8px;
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--night);
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+ul,
+ol {
+  margin: 0 0 16px;
+  padding-left: 1.35em;
+}
+
+li {
+  margin-bottom: 7px;
+}
+
+.meta {
+  margin: 0 0 28px;
+  font-size: 13px;
+  color: var(--ink-faint);
+  letter-spacing: 0.04em;
+}
+
+.note {
+  margin: 22px 0;
+  padding: 16px 18px;
+  background: rgba(201, 162, 75, 0.09);
+  border-left: 3px solid var(--gold);
+  border-radius: 10px;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+}
+
+.price-table {
+  width: 100%;
+  margin: 18px 0 22px;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+
+.price-table th,
+.price-table td {
+  padding: 11px 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(201, 162, 75, 0.22);
+  vertical-align: top;
+}
+
+.price-table th {
+  width: 32%;
+  font-weight: 600;
+  color: var(--night);
+  white-space: nowrap;
+}
+
+.links {
+  display: grid;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.link-card {
+  display: block;
+  padding: 20px 22px;
+  color: var(--ink);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+
+.link-card:hover {
+  transform: translateY(-2px);
+  background: #FFFFFF;
+  border-color: rgba(201, 162, 75, 0.62);
+}
+
+.link-card strong {
+  display: block;
+  margin-bottom: 3px;
+  font-family: "Songti TC", "Noto Serif TC", "STSong", serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--night);
+  letter-spacing: 0.04em;
+}
+
+.link-card span {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+.footer {
+  padding: 0 24px 56px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--ink-faint);
+  letter-spacing: 0.03em;
+}
+
+.footer a {
+  color: var(--ink-soft);
+}
+
+.footer .dot {
+  margin: 0 8px;
+  color: var(--gold);
+}
+
+@media (max-width: 560px) {
+  body {
+    font-size: 15.5px;
+    line-height: 1.85;
+  }
+
+  .site-header {
+    padding: 44px 20px 38px;
+  }
+
+  .site-header::after {
+    inset: 9px;
+    border-radius: 14px;
+  }
+
+  .container {
+    padding: 0 16px 56px;
+  }
+
+  .card {
+    margin-top: 24px;
+    padding: 26px 20px 30px;
+    border-radius: 16px;
+  }
+
+  .price-table th {
+    width: 38%;
+    white-space: normal;
+  }
+}
