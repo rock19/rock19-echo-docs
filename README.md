@@ -6,17 +6,17 @@
 
 | 檔案 | 用途 | 公開網址 |
 |---|---|---|
-| `index.html` | 說明首頁（可作 Support URL） | https://rock19.github.io/echo-docs/ |
-| `terms.html` | 使用條款 / EULA（含 ¥12/月訂閱說明） | https://rock19.github.io/echo-docs/terms.html |
-| `privacy.html` | 隱私政策（可作 Privacy Policy URL） | https://rock19.github.io/echo-docs/privacy.html |
+| `index.html` | 說明首頁（可作 Support URL） | https://rock19.github.io/rock19-echo-docs/ |
+| `terms.html` | 使用條款 / EULA（含 ¥12/月訂閱說明） | https://rock19.github.io/rock19-echo-docs/terms.html |
+| `privacy.html` | 隱私政策（可作 Privacy Policy URL） | https://rock19.github.io/rock19-echo-docs/privacy.html |
 
 ## 首次部署
 
-1. 在 GitHub 建立**公開**倉庫 `rock19/echo-docs`（GitHub Pages 免費方案需要公開倉庫）。
+1. 在 GitHub 建立**公開**倉庫 `rock19/rock19-echo-docs`（GitHub Pages 免費方案需要公開倉庫）。
 2. 在本目錄設定遠端並推送：
 
    ```bash
-   git remote add origin git@github.com:rock19/echo-docs.git
+   git remote add origin git@github.com:rock19/rock19-echo-docs.git
    git push -u origin main
    ```
 
@@ -32,8 +32,8 @@
 App 的連結常數在 `Echo/Sources/Services/LegalLinks.swift`：
 
 ```swift
-static let terms = URL(string: "https://rock19.github.io/echo-docs/terms.html")!
-static let privacy = URL(string: "https://rock19.github.io/echo-docs/privacy.html")!
+static let terms = URL(string: "https://rock19.github.io/rock19-echo-docs/terms.html")!
+static let privacy = URL(string: "https://rock19.github.io/rock19-echo-docs/privacy.html")!
 ```
 
 若 GitHub 使用者名稱或倉庫名稱改變，這兩行必須同步更新。
@@ -49,6 +49,6 @@ static let privacy = URL(string: "https://rock19.github.io/echo-docs/privacy.htm
 
 ## App Store Connect
 
-- **Privacy Policy URL**：`https://rock19.github.io/echo-docs/privacy.html`
-- **EULA**：`https://rock19.github.io/echo-docs/terms.html`（頁面內另附 Apple 標準 EULA 連結）
-- **Support URL**：`https://rock19.github.io/echo-docs/`
+- **Privacy Policy URL**：`https://rock19.github.io/rock19-echo-docs/privacy.html`
+- **EULA**：`https://rock19.github.io/rock19-echo-docs/terms.html`（頁面內另附 Apple 標準 EULA 連結）
+- **Support URL**：`https://rock19.github.io/rock19-echo-docs/`
