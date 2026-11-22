@@ -2,7 +2,7 @@
 
 回響 App 的使用條款與隱私政策，以 GitHub Pages 靜態托管。App 內訂閱頁會直接連結到這裡（Apple 審核指南 3.1.2(c) 要求）。
 
-> 當前狀態（2026-11-22）：已推送到 `rock19/rock19-echo-docs`（`main` 已推送）；GitHub Pages 尚未開啟，三個 URL 仍 404。到倉庫 Settings → Pages 選 `main` / `(root)`，等 1–2 分鐘生效。
+> 當前狀態（2026-11-22）：已推送到 `rock19/rock19-echo-docs`；GitHub Pages 已開啟（`main` / `(root)`），三個 URL 實測 200。
 
 ## 頁面
 
