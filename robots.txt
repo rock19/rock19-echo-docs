@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rock19.github.io/rock19-echo-docs/sitemap.xml
